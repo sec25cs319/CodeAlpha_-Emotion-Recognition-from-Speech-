@@ -1,0 +1,1 @@
+Hi, I'm [name], a Machine Learning intern at CodeAlpha. This project recognises four emotions from speech. I extract MFCC features and train a 1D convolutional network on part of the EMO-DB dataset. On two speakers it never heard, it reached about 78% accuracy. Happy was the hardest emotion. Here is a prediction on a sample clip. The GitHub link is in the post.
